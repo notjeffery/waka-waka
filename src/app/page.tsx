@@ -3,16 +3,6 @@ export default function LandingPage() {
     <main>
       {/* ===================== HERO ===================== */}
       <section className="relative h-screen w-full overflow-hidden bg-ink">
-        {/* background video */}
-        <video
-          className="absolute inset-0 h-full w-full object-cover"
-          src="/market-video.mp4"
-          poster="/market-poster.jpg"
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
 
         {/* translucent overlay */}
         <div className="absolute inset-0 bg-ink/80" />
